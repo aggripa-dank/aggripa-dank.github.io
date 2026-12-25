@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGGRIPA.DANK | Ghana Verified Listings</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{color:#062e1b;background:#fff}
+header{background:#042416;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 5%}
+.header-logo{height:58px;width:auto;display:block}
+nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:15px}
+.pill{background:#22c55e;padding:10px 18px;border-radius:25px;font-weight:bold}
+.hero{min-height:560px;color:#fff;padding:70px 5%;background:linear-gradient(90deg,rgba(4,36,22,.96) 20%,rgba(4,36,22,.35)),url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1800') center/cover}
+.badge{display:inline-block;background:rgba(34,197,94,.25);padding:8px 14px;border-radius:20px;font-size:12px;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:64px;line-height:1.02;margin:22px 0}.hero h1 span{color:#22c55e}
+.hero p{font-size:19px;line-height:1.6;max-width:520px}
+.btn{background:#22c55e;color:#fff;border:0;padding:15px 28px;border-radius:30px;font-weight:bold;margin-top:25px;cursor:pointer}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:35px;font-size:14px}
+section{padding:55px 5%}
+.small{color:#16a34a;font-weight:bold;letter-spacing:2px;font-size:12px}
+h2{font-size:38px;margin:8px 0 25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{height:230px;border-radius:18px;overflow:hidden;position:relative;color:#fff;cursor:pointer;background-size:cover;background-position:center}
+.card:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.card div{position:absolute;left:20px;bottom:18px;z-index:2}
+.card h3{font-size:32px}
+.soon{position:absolute;top:15px;right:15px;z-index:2;background:#22c55e;padding:7px 12px;border-radius:20px;font-size:11px;font-weight:bold}
+.about{display:grid;grid-template-columns:2fr 1fr;gap:50px;background:linear-gradient(90deg,#eef7f0,#fff)}
+.about p{line-height:1.7;max-width:650px}
+.founder{border-left:1px solid #cbd5d1;padding-left:35px}
+.founder h3{font-size:30px;line-height:1.25}.founder span{color:#16a34a}
+footer{background:#042416;color:#fff;padding:22px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
+#popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);align-items:center;justify-content:center;padding:20px;z-index:9}
+.box{background:#fff;padding:35px;border-radius:20px;max-width:420px;text-align:center}
+.box p{margin:15px 0 22px;line-height:1.6}
+@media(max-width:800px){nav{display:none}.hero h1{font-size:44px}.about{grid-template-columns:1fr}.founder{border:0;padding:0}.header-logo{height:46px}}
+</style>
+</head>
+<body>
+<header>
+<img class="header-logo" src="logo-header.png" alt="AGGRIPA.DANK Ghana Verified Listings">
+<nav><a href="#">Home</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#founder">Founder</a><a href="#contact">Contact</a><a class="pill" href="#">✓ Coming Soon</a></nav>
+</header>
+
+<div class="hero">
+<span class="badge">GHANA'S TRUSTED LISTINGS PLATFORM</span>
+<h1>Verified Listings.<br><span>Real Ghana.</span><br>Real Trust.</h1>
+<p>Estates, cars, bikes and housing, all verified, all in one place. Ghana's most trusted marketplace is almost here.</p>
+<button class="btn" onclick="showPopup('AGGRIPA.DANK')">COMING SOON</button>
+<div class="stats"><span>✓ 100% Verified</span><span>Accra • Kumasi • Takoradi</span><span>Built for Ghana</span></div>
+</div>
+
+<section id="categories">
+<div class="small">EXPLORE CATEGORIES</div>
+<h2>What You'll Find on AGGRIPA.DANK</h2>
+<div class="grid">
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900')" onclick="showPopup('Estates')"><span class="soon">COMING SOON</span><div><h3>Estates</h3><p>Homes and Properties</p></div></div>
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=900')" onclick="showPopup('Cars')"><span class="soon">COMING SOON</span><div><h3>Cars</h3><p>Vehicles for Sale</p></div></div>
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=900')" onclick="showPopup('Bikes')"><span class="soon">COMING SOON</span><div><h3>Bikes</h3><p>Motorcycles and Scooters</p></div></div>
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900')" onclick="showPopup('Housing')"><span class="soon">COMING SOON</span><div><h3>Housing</h3><p>Rentals and Apartments</p></div></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div>
+<div class="small">ABOUT THE COMPANY</div>
+<h2>Building Trust in Every Listing.</h2>
+<p>AGGRIPA.DANK is a Ghanaian listings platform built to solve a simple problem, trust. We verify every estate, car, bike and home before it appears, so you can browse and buy with confidence, anywhere in Ghana.</p>
+<p style="margin-top:18px"><strong>Verified First &nbsp;•&nbsp; Made for Ghana &nbsp;•&nbsp; Nationwide</strong></p>
+</div>
+<div class="founder" id="founder">
+<div class="small">MEET THE FOUNDER</div>
+<h3>Stephen Nana<br>Kankam Asiedu<br><span>(STEVE DANKAN)</span></h3>
+<p style="margin-top:15px">Founder, AGGRIPA.DANK, Ghana Verified Listings. Committed to transparency, quality and real opportunities for Ghana.</p>
+</div>
+</section>
+
+<footer id="contact">
+<span>AGGRIPA.DANK ©️ 2026, Ghana Verified Listings. All Rights Reserved.</span>
+<span>Estates | Cars | Bikes | Housing</span>
+<a style="color:#22c55e" href="mailto:aggripadank@gmail.com">aggripadank@gmail.com</a>
+</footer>
+
+<div id="popup"><div class="box">
+<h2 id="popupTitle"></h2>
+<p>Coming Soon. Verified listings are on the way.</p>
+<button class="btn" onclick="closePopup()">Close</button>
+</div></div>
+
+<script>
+function showPopup(name){
+document.getElementById('popupTitle').innerText=name+' Coming Soon';
+document.getElementById('popup').style.display='flex';
+}
+function closePopup(){document.getElementById('popup').style.display='none'}
+</script>
+</body>
+</html>
